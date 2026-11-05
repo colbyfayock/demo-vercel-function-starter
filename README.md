@@ -1,36 +1,30 @@
 # Vercel Function Starter
 
-Easily create a new API endpoint with Vercel Functions.
+A Vercel Functions API starter with a sample `/api/hello` endpoint.
 
 ## Getting Started
 
-1. Clone the reposiory
+- Set up a new project
 
-```
+```bash
 npx degit colbyfayock/demo-vercel-function-starter my-vercel-function
+```
+
+- Navigate to your new project
+
+```bash
 cd my-vercel-function
 ```
 
-2. Install dependencies
+- Install dependencies and the Vercel CLI
 
-```
+```bash
 npm install
-```
-
-3. Install the Vercel CLI
-
-```
 npm install -g vercel@latest
 ```
 
-4. Start your development server
+- Start the local development server
 
-```
+```bash
 vercel dev
 ```
-
-After connecting a project to Vercel, you should have a new endpoint available at http://localhost:3000/api/hello!
-
-## Deploying
-
-Use the Vercel CLI or connect your GitHub repository and publish!
